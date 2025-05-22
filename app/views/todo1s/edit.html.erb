@@ -1,0 +1,12 @@
+<% content_for :title, "Editing todo1" %>
+
+<h1>Editing todo1</h1>
+
+<%= render "form", todo1: @todo1 %>
+
+<br>
+
+<div>
+  <%= link_to "Show this todo1", @todo1 %> |
+  <%= link_to "Back to todo1s", todo1s_path %>
+</div>

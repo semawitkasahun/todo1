@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @todo1 %>
+
+<div>
+  <%= link_to "Edit this todo1", edit_todo1_path(@todo1) %> |
+  <%= link_to "Back to todo1s", todo1s_path %>
+
+  <%= button_to "Destroy this todo1", @todo1, method: :delete %>
+</div>
